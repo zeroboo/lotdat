@@ -1,0 +1,294 @@
+[
+  {
+    "region": "South",
+    "province": "tien-giang",
+    "date": "2026-12-13",
+    "prizes": {
+      "special": [
+        "717499"
+      ],
+      "first": [
+        "79325"
+      ],
+      "second": [
+        "20448"
+      ],
+      "third": [
+        "47542",
+        "08366"
+      ],
+      "fourth": [
+        "30834",
+        "38600",
+        "72499",
+        "15359",
+        "93260",
+        "03332",
+        "41232"
+      ],
+      "fifth": [
+        "1940"
+      ],
+      "sixth": [
+        "1120",
+        "4045",
+        "0617"
+      ],
+      "seventh": [
+        "026"
+      ],
+      "eighth": [
+        "49"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xoso",
+      "xosodaiphat"
+    ]
+  },
+  {
+    "region": "South",
+    "province": "kien-giang",
+    "date": "2026-12-13",
+    "prizes": {
+      "special": [
+        "226612"
+      ],
+      "first": [
+        "02880"
+      ],
+      "second": [
+        "67892"
+      ],
+      "third": [
+        "03634",
+        "89732"
+      ],
+      "fourth": [
+        "80162",
+        "00834",
+        "85554",
+        "46585",
+        "38722",
+        "45114",
+        "12385"
+      ],
+      "fifth": [
+        "9283"
+      ],
+      "sixth": [
+        "3377",
+        "7698",
+        "1448"
+      ],
+      "seventh": [
+        "711"
+      ],
+      "eighth": [
+        "79"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xoso"
+    ]
+  },
+  {
+    "region": "South",
+    "province": "lam-dong",
+    "date": "2026-12-13",
+    "prizes": {
+      "special": [
+        "550223"
+      ],
+      "first": [
+        "09883"
+      ],
+      "second": [
+        "00887"
+      ],
+      "third": [
+        "40361",
+        "59456"
+      ],
+      "fourth": [
+        "54165",
+        "08799",
+        "77401",
+        "88825",
+        "81903",
+        "23746",
+        "53328"
+      ],
+      "fifth": [
+        "1385"
+      ],
+      "sixth": [
+        "5656",
+        "6916",
+        "0789"
+      ],
+      "seventh": [
+        "067"
+      ],
+      "eighth": [
+        "79"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xosodaiphat"
+    ]
+  },
+  {
+    "region": "Central",
+    "province": "khanh-hoa",
+    "date": "2026-12-13",
+    "prizes": {
+      "special": [
+        "962383"
+      ],
+      "first": [
+        "81638"
+      ],
+      "second": [
+        "66877"
+      ],
+      "third": [
+        "81290",
+        "19801"
+      ],
+      "fourth": [
+        "92320",
+        "01042",
+        "02806",
+        "63546",
+        "82454",
+        "39863",
+        "16098"
+      ],
+      "fifth": [
+        "7765"
+      ],
+      "sixth": [
+        "4237",
+        "6137",
+        "4229"
+      ],
+      "seventh": [
+        "843"
+      ],
+      "eighth": [
+        "98"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xoso",
+      "xosodaiphat"
+    ]
+  },
+  {
+    "region": "Central",
+    "province": "kon-tum",
+    "date": "2026-12-13",
+    "prizes": {
+      "special": [
+        "090952"
+      ],
+      "first": [
+        "37477"
+      ],
+      "second": [
+        "37895"
+      ],
+      "third": [
+        "26955",
+        "39398"
+      ],
+      "fourth": [
+        "69082",
+        "69538",
+        "48411",
+        "58718",
+        "06490",
+        "06637",
+        "39790"
+      ],
+      "fifth": [
+        "6138"
+      ],
+      "sixth": [
+        "3395",
+        "8753",
+        "8370"
+      ],
+      "seventh": [
+        "840"
+      ],
+      "eighth": [
+        "35"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xoso",
+      "xosodaiphat"
+    ]
+  },
+  {
+    "region": "Central",
+    "province": "thua-thien-hue",
+    "date": "2026-12-13",
+    "prizes": {
+      "special": [
+        "330749"
+      ],
+      "first": [
+        "62212"
+      ],
+      "second": [
+        "31278"
+      ],
+      "third": [
+        "64188",
+        "71099"
+      ],
+      "fourth": [
+        "12387",
+        "02844",
+        "48486",
+        "68929",
+        "84675",
+        "66165",
+        "82580"
+      ],
+      "fifth": [
+        "7566"
+      ],
+      "sixth": [
+        "6997",
+        "8514",
+        "0692"
+      ],
+      "seventh": [
+        "670"
+      ],
+      "eighth": [
+        "90"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xoso",
+      "xosodaiphat"
+    ]
+  }
+]
