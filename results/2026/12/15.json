@@ -1,0 +1,148 @@
+[
+  {
+    "region": "South",
+    "province": "ba-ria-vung-tau",
+    "date": "2026-12-15",
+    "prizes": {
+      "special": [
+        "961488"
+      ],
+      "first": [
+        "81058"
+      ],
+      "second": [
+        "41925"
+      ],
+      "third": [
+        "99808",
+        "14260"
+      ],
+      "fourth": [
+        "05233",
+        "63530",
+        "78909",
+        "84652",
+        "33264",
+        "75578",
+        "51373"
+      ],
+      "fifth": [
+        "2091"
+      ],
+      "sixth": [
+        "3480",
+        "7838",
+        "1921"
+      ],
+      "seventh": [
+        "439"
+      ],
+      "eighth": [
+        "73"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xoso",
+      "xosodaiphat"
+    ]
+  },
+  {
+    "region": "South",
+    "province": "bac-lieu",
+    "date": "2026-12-15",
+    "prizes": {
+      "special": [
+        "057610"
+      ],
+      "first": [
+        "57287"
+      ],
+      "second": [
+        "86909"
+      ],
+      "third": [
+        "30010",
+        "01742"
+      ],
+      "fourth": [
+        "30779",
+        "43753",
+        "44061",
+        "51184",
+        "83110",
+        "25729",
+        "69319"
+      ],
+      "fifth": [
+        "9721"
+      ],
+      "sixth": [
+        "5915",
+        "7497",
+        "5419"
+      ],
+      "seventh": [
+        "391"
+      ],
+      "eighth": [
+        "72"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xosodaiphat"
+    ]
+  },
+  {
+    "region": "South",
+    "province": "ben-tre",
+    "date": "2026-12-15",
+    "prizes": {
+      "special": [
+        "303258"
+      ],
+      "first": [
+        "71947"
+      ],
+      "second": [
+        "76448"
+      ],
+      "third": [
+        "12202",
+        "04979"
+      ],
+      "fourth": [
+        "45462",
+        "53025",
+        "52723",
+        "18032",
+        "51999",
+        "17937",
+        "43352"
+      ],
+      "fifth": [
+        "3970"
+      ],
+      "sixth": [
+        "3201",
+        "3667",
+        "6341"
+      ],
+      "seventh": [
+        "812"
+      ],
+      "eighth": [
+        "57"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xoso",
+      "xosodaiphat"
+    ]
+  }
+]
