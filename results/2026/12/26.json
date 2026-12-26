@@ -1,0 +1,192 @@
+[
+  {
+    "region": "South",
+    "province": "tp-hcm",
+    "date": "2026-12-26",
+    "prizes": {
+      "special": [
+        "713256"
+      ],
+      "first": [
+        "50790"
+      ],
+      "second": [
+        "18250"
+      ],
+      "third": [
+        "16297",
+        "08983"
+      ],
+      "fourth": [
+        "85687",
+        "09289",
+        "34377",
+        "81863",
+        "23121",
+        "71677",
+        "44777"
+      ],
+      "fifth": [
+        "9907"
+      ],
+      "sixth": [
+        "8231",
+        "5602",
+        "5824"
+      ],
+      "seventh": [
+        "998"
+      ],
+      "eighth": [
+        "02"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xosodaiphat"
+    ]
+  },
+  {
+    "region": "South",
+    "province": "binh-phuoc",
+    "date": "2026-12-26",
+    "prizes": {
+      "special": [
+        "389083"
+      ],
+      "first": [
+        "31820"
+      ],
+      "second": [
+        "55837"
+      ],
+      "third": [
+        "90945",
+        "29398"
+      ],
+      "fourth": [
+        "03443",
+        "73179",
+        "16526",
+        "19583",
+        "50082",
+        "19049",
+        "92548"
+      ],
+      "fifth": [
+        "8904"
+      ],
+      "sixth": [
+        "0817",
+        "3316",
+        "9461"
+      ],
+      "seventh": [
+        "797"
+      ],
+      "eighth": [
+        "28"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc"
+    ]
+  },
+  {
+    "region": "South",
+    "province": "hau-giang",
+    "date": "2026-12-26",
+    "prizes": {
+      "special": [
+        "067090"
+      ],
+      "first": [
+        "35885"
+      ],
+      "second": [
+        "20321"
+      ],
+      "third": [
+        "30658",
+        "36740"
+      ],
+      "fourth": [
+        "80412",
+        "49507",
+        "88806",
+        "63209",
+        "39602",
+        "72772",
+        "53771"
+      ],
+      "fifth": [
+        "3897"
+      ],
+      "sixth": [
+        "1723",
+        "8955",
+        "4821"
+      ],
+      "seventh": [
+        "370"
+      ],
+      "eighth": [
+        "47"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc"
+    ]
+  },
+  {
+    "region": "South",
+    "province": "long-an",
+    "date": "2026-12-26",
+    "prizes": {
+      "special": [
+        "250336"
+      ],
+      "first": [
+        "14730"
+      ],
+      "second": [
+        "64836"
+      ],
+      "third": [
+        "22746",
+        "84436"
+      ],
+      "fourth": [
+        "72226",
+        "48294",
+        "84062",
+        "92453",
+        "73814",
+        "90484",
+        "48644"
+      ],
+      "fifth": [
+        "3863"
+      ],
+      "sixth": [
+        "0309",
+        "1922",
+        "9041"
+      ],
+      "seventh": [
+        "477"
+      ],
+      "eighth": [
+        "03"
+      ]
+    },
+    "source": "minhngoc",
+    "consensusSources": [
+      "minhngoc",
+      "xosodaiphat"
+    ]
+  }
+]
